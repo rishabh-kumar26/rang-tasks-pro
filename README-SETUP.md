@@ -40,3 +40,12 @@ Your existing data stays in the same browser profile on the same device because 
 Open Settings → Smart task reminders. Tap “Allow notifications” and grant permission, enable reminders, and choose a daily reminder time. The app checks incomplete tasks whose due date is today or earlier, and sends one notification per task per day while the app is running (including an active background tab). Marking a task complete stops future reminders.
 
 This local-only PWA cannot reliably schedule notifications while the browser/app is fully closed. Reliable closed-app notifications on both Windows and Android require a push service/backend and device subscription setup.
+
+
+## IIT Patna semester subjects (My College)
+My College now has a Semester + Branch selector. The subject lists come from `iitp-courses.js`. Fill the `common` list (and branch lists) for every semester from the official ACC portal, then bump `CACHE_NAME` in `sw.js` so installed apps refresh. Subjects in the file can be sent to the task subject list with the “Use these as task subjects” button.
+
+## Before Play Store upload
+- The contact email is already set in `privacy.html`. Use the page URL as the privacy policy link in Play Console.
+- Install buttons are hidden automatically when the app runs inside the Android app.
+- `.well-known/assetlinks.json` must be served from the root of the domain (a separate `<username>.github.io` repository for GitHub Pages), not from the project sub-folder.
